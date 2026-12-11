@@ -1,0 +1,26 @@
+# Python / virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment / secrets
+.env
+.env.*
+
+# Databases (regenerated from shopkart-duckdb.sql with the duckdb CLI)
+*.duckdb
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Logs / temp
+*.log
+logs/
+tmp/
