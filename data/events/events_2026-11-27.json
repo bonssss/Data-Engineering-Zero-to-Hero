@@ -1,0 +1,40 @@
+{"event_id": 121, "type": "app_open", "customer_id": 3, "ts": "2026-11-27T20:25:00", "device": {"os": "web"}}
+{"event_id": 122, "type": "checkout", "customer_id": 185, "ts": "2026-11-27T21:13:00", "device": {"os": "android", "app_version": "5.3.0"}, "items": [{"product_id": 3, "qty": 2}, {"product_id": 7, "qty": 2}, {"product_id": 5, "qty": 1}]}
+{"event_id": 123, "type": "app_open", "customer_id": 132, "ts": "2026-11-27T15:05:00", "device": {"os": "ios", "app_version": "5.3.0"}}
+{"event_id": 124, "type": "checkout", "customer_id": 124, "ts": "2026-11-27T07:38:00", "device": {"os": "android", "app_version": "5.3.0"}, "items": [{"product_id": 8, "qty": 1}]}
+{"event_id": 125, "type": "checkout", "customer_id": 75, "ts": "2026-11-27T18:40:00", "device": {"os": "web"}, "items": [{"product_id": 2, "qty": 2}, {"product_id": 1, "qty": 2}, {"product_id": 5, "qty": 1}]}
+{"event_id": 126, "type": "search", "customer_id": 108, "ts": "2026-11-27T16:16:00", "device": {"os": "web"}, "query": "lamp"}
+{"event_id": 127, "type": "search", "customer_id": 55, "ts": "2026-11-27T21:49:00", "device": {"os": "android", "app_version": "5.3.0"}, "query": "shoes"}
+{"event_id": 128, "type": "checkout", "customer_id": 15, "ts": "2026-11-27T17:08:00", "device": {"os": "web"}, "items": [{"product_id": 10, "qty": 2}, {"product_id": 1, "qty": 2}, {"product_id": 6, "qty": 2}]}
+{"event_id": 129, "type": "search", "customer_id": 23, "ts": "2026-11-27T16:47:00", "device": {"os": "ios", "app_version": "5.3.0"}, "query": "lamp"}
+{"event_id": 130, "type": "app_open", "customer_id": 114, "ts": "2026-11-27T23:15:00", "device": {"os": "web"}}
+{"event_id": 131, "type": "app_open", "customer_id": 114, "ts": "2026-11-27T08:38:00", "device": {"os": "ios", "app_version": "5.2.1"}}
+{"event_id": 132, "type": "search", "customer_id": 104, "ts": "2026-11-27T13:32:00", "device": {"os": "web"}, "query": "smartwatch"}
+{"event_id": 133, "type": "app_open", "customer_id": 102, "ts": "2026-11-27T11:15:00", "device": {"os": "ios", "app_version": "5.1.0"}}
+{"event_id": 134, "type": "search", "customer_id": 12, "ts": "2026-11-27T19:17:00", "device": {"os": "web"}, "query": "lamp"}
+{"event_id": 135, "type": "checkout", "customer_id": 156, "ts": "2026-11-27T14:19:00", "device": {"os": "android", "app_version": "5.2.1"}, "items": [{"product_id": 6, "qty": 2}]}
+{"event_id": 136, "type": "app_open", "customer_id": 153, "ts": "2026-11-27T10:43:00", "device": {"os": "android", "app_version": "5.1.0"}}
+{"event_id": 137, "type": "app_open", "customer_id": 92, "ts": "2026-11-27T21:04:00", "device": {"os": "android", "app_version": "5.3.0"}}
+{"event_id": 138, "type": "search", "customer_id": 2, "ts": "2026-11-27T17:55:00", "device": {"os": "android", "app_version": "5.1.0"}, "query": "earbuds"}
+{"event_id": 139, "type": "search", "customer_id": 108, "ts": "2026-11-27T07:57:00", "device": {"os": "ios", "app_version": "5.2.1"}, "query": "earbuds"}
+{"event_id": 140, "type": "checkout", "customer_id": 151, "ts": "2026-11-27T19:16:00", "device": {"os": "android", "app_version": "5.2.1"}, "items": [{"product_id": 5, "qty": 2}, {"product_id": 8, "qty": 1}]}
+{"event_id": 141, "type": "search", "customer_id": 21, "ts": "2026-11-27T10:51:00", "device": {"os": "android", "app_version": "5.1.0"}, "query": "earbuds"}
+{"event_id": 142, "type": "checkout", "customer_id": 12, "ts": "2026-11-27T19:44:00", "device": {"os": "android", "app_version": "5.3.0"}, "items": [{"product_id": 6, "qty": 2}, {"product_id": 9, "qty": 1}]}
+{"event_id": 143, "type": "app_open", "customer_id": 164, "ts": "2026-11-27T17:33:00", "device": {"os": "ios", "app_version": "5.1.0"}}
+{"event_id": 144, "type": "app_open", "customer_id": 155, "ts": "2026-11-27T11:54:00", "device": {"os": "android", "app_version": "5.2.1"}}
+{"event_id": 145, "type": "search", "customer_id": 140, "ts": "2026-11-27T19:00:00", "device": {"os": "web"}, "query": "smartwatch"}
+{"event_id": 146, "type": "search", "customer_id": 58, "ts": "2026-11-27T07:49:00", "device": {"os": "ios", "app_version": "5.3.0"}, "query": "smartwatch"}
+{"event_id": 147, "type": "search", "customer_id": 43, "ts": "2026-11-27T23:00:00", "device": {"os": "ios", "app_version": "5.1.0"}, "query": "smartwatch"}
+{"event_id": 148, "type": "app_open", "customer_id": 8, "ts": "2026-11-27T21:06:00", "device": {"os": "ios", "app_version": "5.2.1"}}
+{"event_id": 149, "type": "app_open", "customer_id": 139, "ts": "2026-11-27T08:24:00", "device": {"os": "ios", "app_version": "5.3.0"}}
+{"event_id": 150, "type": "checkout", "customer_id": 192, "ts": "2026-11-27T16:38:00", "device": {"os": "android", "app_version": "5.3.0"}, "items": [{"product_id": 10, "qty": 2}, {"product_id": 2, "qty": 2}, {"product_id": 4, "qty": 1}]}
+{"event_id": 151, "type": "app_open", "customer_id": 87, "ts": "2026-11-27T14:53:00", "device": {"os": "android", "app_version": "5.3.0"}}
+{"event_id": 152, "type": "search", "customer_id": 148, "ts": "2026-11-27T23:27:00", "device": {"os": "ios", "app_version": "5.1.0"}, "query": "lamp"}
+{"event_id": 153, "type": "search", "customer_id": 20, "ts": "2026-11-27T07:41:00", "device": {"os": "web"}, "query": "earbuds"}
+{"event_id": 154, "type": "checkout", "customer_id": 157, "ts": "2026-11-27T13:45:00", "device": {"os": "web"}, "items": [{"product_id": 9, "qty": 2}], "coupon": "DIWALI10"}
+{"event_id": 155, "type": "search", "customer_id": 154, "ts": "2026-11-27T14:13:00", "device": {"os": "android", "app_version": "5.3.0"}, "query": "saree"}
+{"event_id": 156, "type": "checkout", "customer_id": 20, "ts": "2026-11-27T18:10:00", "device": {"os": "ios", "app_version": "5.3.0"}, "items": [{"product_id": 1, "qty": 2}], "coupon": "DIWALI10"}
+{"event_id": 157, "type": "search", "customer_id": 55, "ts": "2026-11-27T09:59:00", "device": {"os": "web"}, "query": "lamp"}
+{"event_id": 158, "type": "app_open", "customer_id": 127, "ts": "2026-11-27T18:24:00", "device": {"os": "web"}}
+{"event_id": 159, "type": "checkout", "customer_id": 40, "ts": "2026-11-27T07:24:00", "device": {"os": "ios", "app_version": "5.3.0"}, "items": [{"product_id": 2, "qty": 1}, {"product_id": 12, "qty": 2}]}
+{"event_id": 160, "type": "app_open", "customer_id": 190, "ts": "2026-11-27T14:58:00", "device": {"os": "android", "app_version": "5.3.0"}}

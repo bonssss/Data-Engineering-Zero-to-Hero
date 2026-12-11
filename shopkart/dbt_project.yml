@@ -1,0 +1,6 @@
+name: shopkart
+version: "1.0.0"
+profile: shopkart
+models:
+  shopkart:
+    +materialized: table

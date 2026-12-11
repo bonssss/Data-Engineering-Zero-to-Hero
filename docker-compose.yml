@@ -1,0 +1,15 @@
+# Services for the Data Engineering Zero to Hero labs. Start only what a lab needs, e.g.:
+#   docker compose up -d postgres      (Python and modelling modules)
+#   docker compose up -d kafka         (streaming module)
+# Airflow uses Apache's official compose file: see the Airflow lesson.
+services:
+  postgres:
+    image: postgres:17
+    container_name: pg
+    environment:
+      POSTGRES_PASSWORD: shopkart
+    ports: ["5434:5432"]
+  kafka:
+    image: apache/kafka:4.3.1
+    container_name: kafka
+    ports: ["9092:9092"]

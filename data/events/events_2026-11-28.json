@@ -1,0 +1,40 @@
+{"event_id": 161, "type": "checkout", "customer_id": 16, "ts": "2026-11-28T18:04:00", "device": {"os": "web"}, "items": [{"product_id": 6, "qty": 1}, {"product_id": 8, "qty": 1}], "coupon": "WINTER15"}
+{"event_id": 162, "type": "checkout", "customer_id": 13, "ts": "2026-11-28T09:57:00", "device": {"os": "android", "app_version": "5.3.0"}, "items": [{"product_id": 11, "qty": 1}]}
+{"event_id": 163, "type": "search", "customer_id": 182, "ts": "2026-11-28T14:12:00", "device": {"os": "android", "app_version": "5.3.0"}, "query": "smartwatch"}
+{"event_id": 164, "type": "app_open", "customer_id": 47, "ts": "2026-11-28T23:49:00", "device": {"os": "web"}}
+{"event_id": 165, "type": "search", "customer_id": 127, "ts": "2026-11-28T20:50:00", "device": {"os": "android", "app_version": "5.1.0"}, "query": "saree"}
+{"event_id": 166, "type": "app_open", "customer_id": 57, "ts": "2026-11-28T17:38:00", "device": {"os": "ios", "app_version": "5.3.0"}}
+{"event_id": 167, "type": "search", "customer_id": 111, "ts": "2026-11-28T23:44:00", "device": {"os": "web"}, "query": "shoes"}
+{"event_id": 168, "type": "checkout", "customer_id": 27, "ts": "2026-11-28T19:40:00", "device": {"os": "web"}, "items": [{"product_id": 10, "qty": 2}]}
+{"event_id": 169, "type": "checkout", "customer_id": 13, "ts": "2026-11-28T18:10:00", "device": {"os": "ios", "app_version": "5.1.0"}, "items": [{"product_id": 2, "qty": 1}]}
+{"event_id": 170, "type": "checkout", "customer_id": 56, "ts": "2026-11-28T10:25:00", "device": {"os": "android", "app_version": "5.3.0"}, "items": [{"product_id": 2, "qty": 1}, {"product_id": 9, "qty": 2}], "coupon": "WINTER15"}
+{"event_id": 171, "type": "checkout", "customer_id": 11, "ts": "2026-11-28T09:44:00", "device": {"os": "web"}, "items": [{"product_id": 8, "qty": 1}, {"product_id": 2, "qty": 1}, {"product_id": 5, "qty": 2}]}
+{"event_id": 172, "type": "app_open", "customer_id": 84, "ts": "2026-11-28T18:01:00", "device": {"os": "web"}}
+{"event_id": 173, "type": "app_open", "customer_id": 104, "ts": "2026-11-28T17:53:00", "device": {"os": "web"}}
+{"event_id": 174, "type": "app_open", "customer_id": 129, "ts": "2026-11-28T21:16:00", "device": {"os": "android", "app_version": "5.3.0"}}
+{"event_id": 175, "type": "app_open", "customer_id": 88, "ts": "2026-11-28T14:43:00", "device": {"os": "web"}}
+{"event_id": 176, "type": "search", "customer_id": 159, "ts": "2026-11-28T08:31:00", "device": {"os": "ios", "app_version": "5.3.0"}, "query": "earbuds"}
+{"event_id": 177, "type": "search", "customer_id": 37, "ts": "2026-11-28T16:09:00", "device": {"os": "ios", "app_version": "5.1.0"}, "query": "shoes"}
+{"event_id": 178, "type": "app_open", "customer_id": 169, "ts": "2026-11-28T18:29:00", "device": {"os": "web"}}
+{"event_id": 179, "type": "search", "customer_id": 167, "ts": "2026-11-28T17:54:00", "device": {"os": "ios", "app_version": "5.1.0"}, "query": "saree"}
+{"event_id": 180, "type": "checkout", "customer_id": 173, "ts": "2026-11-28T16:29:00", "device": {"os": "web"}, "items": [{"product_id": 7, "qty": 1}, {"product_id": 10, "qty": 2}], "coupon": "DIWALI10"}
+{"event_id": 181, "type": "checkout", "customer_id": 101, "ts": "2026-11-28T11:33:00", "device": {"os": "ios", "app_version": "5.2.1"}, "items": [{"product_id": 7, "qty": 2}, {"product_id": 2, "qty": 2}, {"product_id": 8, "qty": 2}]}
+{"event_id": 182, "type": "app_open", "customer_id": 4, "ts": "2026-11-28T19:08:00", "device": {"os": "web"}}
+{"event_id": 183, "type": "checkout", "customer_id": 156, "ts": "2026-11-28T10:48:00", "device": {"os": "ios", "app_version": "5.1.0"}, "items": [{"product_id": 7, "qty": 2}, {"product_id": 3, "qty": 2}], "coupon": "DIWALI10"}
+{"event_id": 184, "type": "search", "customer_id": 79, "ts": "2026-11-28T19:56:00", "device": {"os": "android", "app_version": "5.2.1"}, "query": "shoes"}
+{"event_id": 185, "type": "checkout", "customer_id": 153, "ts": "2026-11-28T20:30:00", "device": {"os": "web"}, "items": [{"product_id": 1, "qty": 2}, {"product_id": 2, "qty": 2}, {"product_id": 7, "qty": 1}]}
+{"event_id": 186, "type": "search", "customer_id": 191, "ts": "2026-11-28T16:02:00", "device": {"os": "web"}, "query": "saree"}
+{"event_id": 187, "type": "checkout", "customer_id": 17, "ts": "2026-11-28T13:05:00", "device": {"os": "ios", "app_version": "5.1.0"}, "items": [{"product_id": 3, "qty": 2}, {"product_id": 6, "qty": 1}, {"product_id": 12, "qty": 1}], "coupon": "WINTER15"}
+{"event_id": 188, "type": "app_open", "customer_id": 191, "ts": "2026-11-28T23:20:00", "device": {"os": "android", "app_version": "5.1.0"}}
+{"event_id": 189, "type": "checkout", "customer_id": 191, "ts": "2026-11-28T16:38:00", "device": {"os": "web"}, "items": [{"product_id": 2, "qty": 1}, {"product_id": 8, "qty": 1}], "coupon": "DIWALI10"}
+{"event_id": 190, "type": "checkout", "customer_id": 87, "ts": "2026-11-28T18:58:00", "device": {"os": "android", "app_version": "5.3.0"}, "items": [{"product_id": 4, "qty": 1}, {"product_id": 6, "qty": 1}, {"product_id": 12, "qty": 1}]}
+{"event_id": 191, "type": "checkout", "customer_id": 96, "ts": "2026-11-28T14:18:00", "device": {"os": "android", "app_version": "5.2.1"}, "items": [{"product_id": 3, "qty": 1}, {"product_id": 4, "qty": 1}, {"product_id": 12, "qty": 1}]}
+{"event_id": 192, "type": "checkout", "customer_id": 38, "ts": "2026-11-28T15:58:00", "device": {"os": "web"}, "items": [{"product_id": 12, "qty": 1}, {"product_id": 4, "qty": 2}]}
+{"event_id": 193, "type": "checkout", "customer_id": 165, "ts": "2026-11-28T22:32:00", "device": {"os": "ios", "app_version": "5.1.0"}, "items": [{"product_id": 5, "qty": 1}]}
+{"event_id": 194, "type": "search", "customer_id": 163, "ts": "2026-11-28T11:44:00", "device": {"os": "ios", "app_version": "5.3.0"}, "query": "earbuds"}
+{"event_id": 195, "type": "checkout", "customer_id": 12, "ts": "2026-11-28T20:59:00", "device": {"os": "android", "app_version": "5.1.0"}, "items": [{"product_id": 3, "qty": 1}, {"product_id": 4, "qty": 2}, {"product_id": 2, "qty": 1}]}
+{"event_id": 196, "type": "app_open", "customer_id": 168, "ts": "2026-11-28T19:09:00", "device": {"os": "android", "app_version": "5.3.0"}}
+{"event_id": 197, "type": "app_open", "customer_id": 80, "ts": "2026-11-28T21:33:00", "device": {"os": "ios", "app_version": "5.2.1"}}
+{"event_id": 198, "type": "search", "customer_id": 198, "ts": "2026-11-28T17:23:00", "device": {"os": "ios", "app_version": "5.1.0"}, "query": "shoes"}
+{"event_id": 199, "type": "search", "customer_id": 122, "ts": "2026-11-28T11:26:00", "device": {"os": "ios", "app_version": "5.2.1"}, "query": "saree"}
+{"event_id": 200, "type": "checkout", "customer_id": 197, "ts": "2026-11-28T23:34:00", "device": {"os": "web"}, "items": [{"product_id": 4, "qty": 2}]}
